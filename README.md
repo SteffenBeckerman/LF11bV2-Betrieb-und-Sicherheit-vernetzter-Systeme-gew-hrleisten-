@@ -268,9 +268,152 @@ Selbstständige Risikoanalysen für kleine Netzwerke durchführen können
 Lernzielkontrolle (LZK) / Prüfung
 In dem Lernfeld wird eine Lernzielkontrolle geschrieben.
 
+_________________________
+
+### Lernfeld 11B: Betrieb und Sicherheit vernetzter Systeme gewährleisten
+
+- **Anzahl Unterrichtseinheiten (UE):** 90
+- **Anzahl Tage:** 10
+- **Anzahl Wochen:** 2
+- **Anzahl Monate:** 0,5
+
+#### Woche 1
+
+- Grundlagen Betrieb und Sicherheit vernetzter Systeme
+- OSI-Modell
+- Transportprotokolle
+- Ports
+- Routing
+- IPv4/IPv6
+- Subnetting IPv4
+- Gründe für IPv6
+- IP-Header IPv4 vs. IPv6
+- Routing IPv4
+- Adressbereiche
+- Multicast IPv6
+- ICMPv6
+- Subnetting IPv6
+- Verschlüsselung
+- Symmetrische und asymmetrische Verschlüsselung
+- (PGP, SSH, TLS, IPSec)
+- Praxistransfer Linux Server
+- Installation und Administration Webserver unter Linux
+
+#### Lernziele
+
+Wiederholung der Grundlagen Netzwerk zur Vertiefung  
+Grundlagen IPv6 verstehen und anwenden (Subnetting, Multicast)  
+Installation und Inbetriebnahme eines Webservers unter Linux selbstständig durchführen
+
+#### Woche 2
+
+- StGB § 2020 Hackerparagraph
+- Einstieg in das Thema Penetration Testing
+- Werkzeuge Penetration Testing
+- Einführung Wireshark (Netzwerk-Monitoring)
+- Einführung
+- Mitschnitte
+- Mitschnittfilter
+- Anzeigefilter
+- Netzwerk-Monitoring (ARP, IP-Header, TCP, UDP DNS)
+- Monitoring unverschlüsselter Kommunikation (HTTP, FTP)
+- Monitoring verschlüsselter Kommunikation (SSH, SFTP, FTPS, TLS)
+- Firewall-Typen
+- Wiederholung Paketfilter
+- Grundlagen Intrusion Detection System and Intrusion Prevention System
+- IT-Risikonanalyse (Bedrohungen, Auswirkungen, Prioritäten, Gegenmaßnahmen)
+- Übungen Wireshark
+- FTP- Server mit TLS unter Debian
+- IDS Snort
+- Wiederhlungen und Vertiedung
+- Gruppenarbeit zur Risikonanalyse
+
+#### Lernziele
+
+Rechtsgrundlage im Umgang mit IT-Security verstehen  
+Netzwerkverkehr eigenständig analysieren können  
+Selbstständige Risikoanalysen für kleine Netzwerke durchführen können
+
+#### Lernzielkontrolle (LZK) / Prüfung
+
+In dem Lernfeld wird eine Lernzielkontrolle geschrieben.
+
+Zuletzt geändert: Dienstag, 23. Juli 2024, 07:01
 
 
 
+______________________
+
+
+### Lernfeld 11B: Betrieb und Sicherheit vernetzter Systeme gewährleisten
+
+- **Anzahl Unterrichtseinheiten (UE):** 90
+- **Anzahl Tage:** 10
+- **Anzahl Wochen:** 2
+- **Anzahl Monate:** 0,5
+
+#### Woche 1
+
+- Grundlagen Betrieb und Sicherheit vernetzter Systeme
+- OSI-Modell
+- Transportprotokolle
+- Ports
+- Routing
+- IPv4/IPv6
+- Subnetting IPv4
+- Gründe für IPv6
+- IP-Header IPv4 vs. IPv6
+- Routing IPv4
+- Adressbereiche
+- Multicast IPv6
+- ICMPv6
+- Subnetting IPv6
+- Verschlüsselung
+- Symmetrische und asymmetrische Verschlüsselung
+- (PGP, SSH, TLS, IPSec)
+- Praxistransfer Linux Server
+- Installation und Administration Webserver unter Linux
+
+#### Lernziele
+
+Wiederholung der Grundlagen Netzwerk zur Vertiefung  
+Grundlagen IPv6 verstehen und anwenden (Subnetting, Multicast)  
+Installation und Inbetriebnahme eines Webservers unter Linux selbstständig durchführen
+
+#### Woche 2
+
+- StGB § 2020 Hackerparagraph
+- Einstieg in das Thema Penetration Testing
+- Werkzeuge Penetration Testing
+- Einführung Wireshark (Netzwerk-Monitoring)
+- Einführung
+- Mitschnitte
+- Mitschnittfilter
+- Anzeigefilter
+- Netzwerk-Monitoring (ARP, IP-Header, TCP, UDP DNS)
+- Monitoring unverschlüsselter Kommunikation (HTTP, FTP)
+- Monitoring verschlüsselter Kommunikation (SSH, SFTP, FTPS, TLS)
+- Firewall-Typen
+- Wiederholung Paketfilter
+- Grundlagen Intrusion Detection System and Intrusion Prevention System
+- IT-Risikonanalyse (Bedrohungen, Auswirkungen, Prioritäten, Gegenmaßnahmen)
+- Übungen Wireshark
+- FTP- Server mit TLS unter Debian
+- IDS Snort
+- Wiederhlungen und Vertiedung
+- Gruppenarbeit zur Risikonanalyse
+
+#### Lernziele
+
+Rechtsgrundlage im Umgang mit IT-Security verstehen  
+Netzwerkverkehr eigenständig analysieren können  
+Selbstständige Risikoanalysen für kleine Netzwerke durchführen können
+
+#### Lernzielkontrolle (LZK) / Prüfung
+
+In dem Lernfeld wird eine Lernzielkontrolle geschrieben.
+
+Zuletzt geändert: Dienstag, 23. Juli 2024, 07:01
 
 
 _________________________
