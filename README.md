@@ -308,7 +308,12 @@ Tag 10 IT-Risikoanalyse Datei
 
 _______________________
 
+# Übungsmaterial
+
 
 <img width="589" height="830" alt="image" src="https://github.com/user-attachments/assets/778263a1-b618-430f-9c2b-f975f15055eb" />
 
+
+
+# LZK-Vorbereitung
 
